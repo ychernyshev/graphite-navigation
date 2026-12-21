@@ -1,0 +1,33 @@
+{
+  "name": "graphite-navigation",
+  "version": "1.0.0",
+  "repository": "https://github.com/ychernyshev/graphite-navigation.git",
+  "author": "Eugene <eugene_chernyshev@yahoo.com>",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "@typescript/typescript6": "^6.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vite-plugin-dts": "^5.1.2"
+  },
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/graphite-navigation.umd.cjs",
+  "module": "./dist/graphite-navigation.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/graphite-navigation.js",
+      "require": "./dist/graphite-navigation.umd.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  }
+}
